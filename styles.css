@@ -1,0 +1,49 @@
+body {
+    color: white;
+    background: rgb(141, 6, 6);
+    margin: 0px;
+    font-family: "Eater", serif;
+}
+
+header{
+    border-bottom: solid 2px rgb(1, 5, 0);
+    padding: 20px;
+    font-size:32px;
+    color: rgb(0, 0, 0);
+}
+
+.luiz {
+background: rgb(182, 5, 5);
+padding-bottom:80px;
+padding-top:80px;
+display: flex;
+justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+p {
+    font-size: 20px
+}
+
+img {
+    height: 250px;
+}
+ 
+
+.stranger {
+display: flex;
+overflow-x: auto;
+gap: 10px;
+}
+
+.luizhp {
+    padding-left: 20px;
+    padding-right: 20px;
+}
